@@ -1,0 +1,31 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local virtual envs (never copy these into the image)
+.venvPerps/
+venvPerps/
+
+# Notebook + editor cruft
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Git and other metadata
+.git/
+.gitignore
+
+# Data / artifacts (don’t bake data into images)
+data/
+outputs/
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Env files (can contain secrets)
+.env
+.env.*
